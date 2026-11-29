@@ -2,14 +2,14 @@
   "schema_version": 1,
   "source": "aviationweather.gov/api/data/metar",
   "station": "KDVT",
-  "fetched_at_utc": "2026-11-28T23:34:00Z",
-  "observed_at_utc": "2026-11-28T22:53:00Z",
-  "temperature_c": 22.2,
-  "dewpoint_c": 2.2,
+  "fetched_at_utc": "2026-11-29T05:55:21Z",
+  "observed_at_utc": "2026-11-29T04:53:00Z",
+  "temperature_c": 15.0,
+  "dewpoint_c": 6.1,
   "wind_speed_kt": 5,
-  "wind_direction_deg": 230,
+  "wind_direction_deg": 30,
   "visibility_mi": 10.0,
-  "altimeter_in_hg": 29.92,
+  "altimeter_in_hg": 29.98,
   "flight_category": "VFR",
-  "raw_metar": "METAR KDVT 282253Z 23005KT 10SM CLR 22/02 A2992 RMK AO2 SLP120 T02220022"
+  "raw_metar": "METAR KDVT 290453Z AUTO 03005KT 10SM CLR 15/06 A2998 RMK AO2 SLP142 T01500061 $"
 }
