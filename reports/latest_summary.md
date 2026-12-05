@@ -1,12 +1,12 @@
 # Latest Weather Summary
 
 - Station: KDVT
-- Observed at: 2026-12-05T03:53:00Z
-- Generated at: 2026-12-05T04:05:00Z
-- Temp: 57.0F (13.9C), change since last: -7.0F
-- Wind: 3kt from 270deg
+- Observed at: 2026-12-05T13:53:00Z
+- Generated at: 2026-12-05T14:00:52Z
+- Temp: 45.0F (7.2C), change since last: -12.1F
+- Wind: 0kt from 0deg
 - Visibility: 10.0 mi
-- Altimeter: 29.95 inHg
+- Altimeter: 29.98 inHg
 
 ## Notable Events
 - Flight category is VFR.
