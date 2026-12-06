@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "source": "aviationweather.gov/api/data/metar",
+  "station": "KDVT",
+  "fetched_at_utc": "2026-12-06T12:54:54Z",
+  "observed_at_utc": "2026-12-06T11:53:00Z",
+  "temperature_c": 6.1,
+  "dewpoint_c": 2.8,
+  "wind_speed_kt": 5,
+  "wind_direction_deg": 40,
+  "visibility_mi": null,
+  "altimeter_in_hg": 30.11,
+  "flight_category": null,
+  "raw_metar": "METAR KDVT 061153Z AUTO 04005KT CLR 06/03 A3011 RMK AO2 SLP189 T00610028 10078 20056 55001 $"
+}
