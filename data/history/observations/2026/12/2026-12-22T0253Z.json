@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "source": "aviationweather.gov/api/data/metar",
+  "station": "KDVT",
+  "fetched_at_utc": "2026-12-22T03:02:23Z",
+  "observed_at_utc": "2026-12-22T02:53:00Z",
+  "temperature_c": 13.9,
+  "dewpoint_c": 6.7,
+  "wind_speed_kt": 5,
+  "wind_direction_deg": 60,
+  "visibility_mi": 10.0,
+  "altimeter_in_hg": 29.71,
+  "flight_category": "VFR",
+  "raw_metar": "METAR KDVT 220253Z COR 06005KT 10SM BKN070 BKN085 14/07 A2971 RMK AO2 SLP051 T01390067 58007"
+}
