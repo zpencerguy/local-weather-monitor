@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "source": "aviationweather.gov/api/data/metar",
+  "station": "KDVT",
+  "fetched_at_utc": "2026-12-30T00:08:24Z",
+  "observed_at_utc": "2026-12-29T23:53:00Z",
+  "temperature_c": 16.7,
+  "dewpoint_c": -5.6,
+  "wind_speed_kt": null,
+  "wind_direction_deg": null,
+  "visibility_mi": 10.0,
+  "altimeter_in_hg": 29.93,
+  "flight_category": null,
+  "raw_metar": "METAR KDVT 292353Z AUTO 10SM 17/M06 A2993 RMK AO2 SLP126 6//// T01671056 10183 20156 53005 PNO $"
+}
