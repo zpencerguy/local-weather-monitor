@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "source": "aviationweather.gov/api/data/metar",
+  "station": "KDVT",
+  "fetched_at_utc": "2026-12-31T18:25:55Z",
+  "observed_at_utc": "2026-12-31T17:53:00Z",
+  "temperature_c": 16.1,
+  "dewpoint_c": 3.9,
+  "wind_speed_kt": 3,
+  "wind_direction_deg": 220,
+  "visibility_mi": 10.0,
+  "altimeter_in_hg": 30.05,
+  "flight_category": "VFR",
+  "raw_metar": "METAR KDVT 311753Z 22003KT 10SM CLR 16/04 A3005 RMK AO2 SLP165 T01610039 10161 20078 53008"
+}
