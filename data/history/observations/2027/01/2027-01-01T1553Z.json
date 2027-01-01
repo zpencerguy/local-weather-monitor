@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "source": "aviationweather.gov/api/data/metar",
+  "station": "KDVT",
+  "fetched_at_utc": "2027-01-01T16:24:16Z",
+  "observed_at_utc": "2027-01-01T15:53:00Z",
+  "temperature_c": 11.1,
+  "dewpoint_c": 3.9,
+  "wind_speed_kt": 0,
+  "wind_direction_deg": 0,
+  "visibility_mi": 10.0,
+  "altimeter_in_hg": 29.92,
+  "flight_category": "VFR",
+  "raw_metar": "METAR KDVT 011553Z 00000KT 10SM CLR 11/04 A2992 RMK AO2 SLP124 T01110039"
+}
